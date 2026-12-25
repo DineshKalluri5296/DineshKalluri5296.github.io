@@ -202,26 +202,20 @@
 
     <div class="project-grid">
 
-     
 <!-- PROJECT 1: AWS EKS INFRASTRUCTURE AUTOMATION -->
 <article class="project-card">
 
-  <a
-    href="aws-eks-architecture.png"
-    target="_blank"
-    rel="noopener"
-    class="project-image-link"
-    aria-label="Open full-size AWS EKS architecture diagram">
+  <div class="architecture-preview">
+    <span class="architecture-icon">☁</span>
+    <h3>AWS EKS Architecture</h3>
 
-    <div class="architecture-preview">
-       <span class="architecture-icon">☁</span>
-       <h3>AWS EKS Architecture</h3>
-       <button class="architecture-btn" id="viewArchitecture">
-          View Architecture
-       </button>
-    </div>
-
-  </a>
+    <button
+      type="button"
+      class="architecture-btn"
+      id="viewArchitecture">
+      View Architecture
+    </button>
+  </div>
 
   <div class="project-body">
 
@@ -242,21 +236,49 @@
       <span>Terraform</span>
       <span>EKS</span>
       <span>ECR</span>
+      <span>GitHub Actions</span>
     </div>
 
     <a
-      href="https://github.com/DineshKalluri5296/AWS-EKS-Infrastructure-Automation"
+      href="https://github.com/DineshKalluri5296/Devops"
       target="_blank"
       rel="noopener">
       View GitHub Repository ↗
     </a>
 
     <p class="image-hint">
-      Click the architecture diagram to view full size.
+      Click View Architecture to explore the infrastructure diagram.
     </p>
 
   </div>
 </article>
+
+<!-- ARCHITECTURE POPUP -->
+<div
+  class="architecture-modal"
+  id="architectureModal"
+  aria-hidden="true">
+
+  <div class="architecture-modal-content">
+
+    <button
+      type="button"
+      class="close-architecture"
+      id="closeArchitecture"
+      aria-label="Close architecture">
+      &times;
+    </button>
+
+    <h2>AWS EKS Infrastructure Architecture</h2>
+
+    <img
+      src="aws-eks-architecture.png"
+      alt="AWS EKS Infrastructure Architecture Diagram">
+
+  </div>
+</div>
+
+     
 
       <!-- PROJECT 2 -->
       <article class="project-card">
