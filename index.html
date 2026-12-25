@@ -1,469 +1,264 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Dinesh Kalluri - DevOps Engineer specializing in AWS, Terraform, Kubernetes, CI/CD and MLOps.">
+  <meta name="description" content="Dinesh Kalluri - DevOps Engineer specializing in AWS, Terraform, Kubernetes and CI/CD automation.">
   <title>Dinesh Kalluri | DevOps Engineer</title>
-  <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
 <header class="site-header">
-  <a class="logo" href="#">DK.</a>
-
-  <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
-
-  <nav class="nav-links">
-    <a href="#about">About</a>
-    <a href="#skills">Expertise</a>
-    <a href="#projects">Projects</a>
-    <a href="#journey">Experience</a>
-    <a href="#education">Education</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
-  <a class="header-cta" href="#contact">Let's connect ↗</a>
+  <div class="container nav-container">
+    <a class="logo" href="#home">DK<span>.</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 
 <main>
-
-<!-- HERO -->
-
 <section class="hero" id="home">
   <div class="container hero-container">
-
-    <!-- LEFT SIDE: INTRODUCTION -->
     <div class="hero-copy">
-      <span class="overline">WELCOME TO MY PORTFOLIO</span>
-
-      <h1>
-        Hi, I'm <span>Dinesh Kalluri</span>
-      </h1>
-
-      <h3 class="role-line">DevOps Engineer</h3>
-
+      <p class="eyebrow">OPEN TO DEVOPS OPPORTUNITIES</p>
+      <h1>Hi, I'm <span>Dinesh Kalluri</span></h1>
+      <h2>DevOps Engineer | AWS Cloud | Kubernetes | Terraform</h2>
       <p class="hero-description">
-        DevOps Engineer experienced in AWS, Terraform,
-        Docker, Kubernetes, Jenkins and CI/CD automation.
-        Passionate about building scalable cloud infrastructure
-        and automating deployments.
+        I build automated cloud infrastructure, scalable container
+        platforms and reliable CI/CD pipelines. I enjoy simplifying
+        deployments through automation and infrastructure as code.
       </p>
-
+      <div class="hero-tags">
+        <span>AWS</span><span>Terraform</span><span>Docker</span>
+        <span>Kubernetes</span><span>Jenkins</span><span>GitHub Actions</span>
+      </div>
       <div class="hero-actions">
-        <a href="#projects" class="button-primary">
-          View My Projects
-        </a>
-
-        <a href="#contact" class="button-secondary">
-          Contact Me
-        </a>
+        <a class="btn btn-primary" href="#projects">Explore Projects</a>
+        <a class="btn btn-outline" href="#contact">Contact Me</a>
       </div>
     </div>
 
-    <!-- RIGHT SIDE: PROFILE PHOTO AND EXPERIENCE -->
     <div class="hero-profile">
-
-      <div class="profile-placeholder">
-        <img src="profile.jpeg"
-             alt="Dinesh Kalluri Profile Photo">
+      <div class="profile-frame">
+        <img src="profile.jpeg" alt="Dinesh Kalluri - DevOps Engineer">
       </div>
-
       <div class="experience-card">
-        <h2>6 Years</h2>
-        <p>IT Experience</p>
+        <strong>6 Years</strong>
+        <span>IT Experience</span>
       </div>
-
     </div>
-
   </div>
 </section>
 
-
-<!-- ABOUT -->
 <section class="section" id="about">
-  <div class="section-heading">
-    <p class="eyebrow">01 / ABOUT</p>
-    <h2>A little about me.</h2>
-  </div>
-
-  <div class="about-grid">
-    <p class="large-copy">
-      I enjoy making software delivery faster, safer, and more dependable.
-    </p>
-
-    <div class="about-text">
+  <div class="container">
+    <p class="eyebrow">01 / ABOUT ME</p>
+    <h2 class="section-title">Building reliable systems through automation.</h2>
+    <div class="about-content">
       <p>
-        I'm Dinesh Kalluri, a DevOps Engineer with experience in cloud
-        infrastructure, CI/CD automation, containerization, and
-        production support.
+        I am a DevOps Engineer with 6 years of IT experience, focused on
+        cloud infrastructure, CI/CD automation, containerization and
+        deployment engineering.
       </p>
-
       <p>
-        I work with AWS, Terraform, Jenkins, GitHub Actions, Docker,
-        Kubernetes, and monitoring tools to automate infrastructure
-        and application delivery.
+        My technical experience includes AWS cloud services, Terraform,
+        Docker, Kubernetes, Jenkins, GitHub Actions and Linux. I work
+        with infrastructure automation and deployment workflows to make
+        software delivery more consistent and reliable.
       </p>
-
       <p>
-        I also explore MLOps by building machine learning workflows
-        covering model development, deployment, and lifecycle management.
+        I have worked with teams supporting cloud environments,
+        application deployments, infrastructure provisioning,
+        troubleshooting and monitoring. My project work includes
+        Terraform-based AWS infrastructure and Kubernetes deployment
+        automation using GitHub Actions.
       </p>
     </div>
   </div>
 </section>
 
-<!-- SKILLS -->
-<section class="section" id="skills">
-  <div class="section-heading">
-    <p class="eyebrow">02 / EXPERTISE</p>
-    <h2>Tools I use to build & ship.</h2>
-  </div>
-
-  <div class="skill-grid">
-
-    <article class="skill-card">
-      <div class="skill-symbol">☁</div>
-      <h3>Cloud & Infrastructure</h3>
-      <p>Provisioning and managing cloud environments.</p>
-      <div class="chips">
-        <span>AWS</span><span>EC2</span><span>VPC</span>
-        <span>IAM</span><span>S3</span><span>EKS</span><span>ECR</span>
-      </div>
-    </article>
-
-    <article class="skill-card">
-      <div class="skill-symbol">⌘</div>
-      <h3>Infrastructure as Code</h3>
-      <p>Automating infrastructure using version-controlled code.</p>
-      <div class="chips">
-        <span>Terraform</span><span>Modules</span>
-        <span>CloudFormation</span>
-      </div>
-    </article>
-
-    <article class="skill-card">
-      <div class="skill-symbol">⟳</div>
-      <h3>CI/CD & Automation</h3>
-      <p>Automating build, test, and deployment workflows.</p>
-      <div class="chips">
-        <span>Jenkins</span><span>GitHub Actions</span>
-        <span>Git</span><span>GitLab CI</span>
-      </div>
-    </article>
-
-    <article class="skill-card">
-      <div class="skill-symbol">▦</div>
-      <h3>Containers & Orchestration</h3>
-      <p>Packaging and deploying applications.</p>
-      <div class="chips">
-        <span>Docker</span><span>Kubernetes</span>
-        <span>Amazon EKS</span><span>Helm</span>
-      </div>
-    </article>
-
-    <article class="skill-card">
-      <div class="skill-symbol">$_</div>
-      <h3>Systems & Monitoring</h3>
-      <p>System administration, scripting, and observability.</p>
-      <div class="chips">
-        <span>Linux</span><span>Bash</span><span>Python</span>
-        <span>CloudWatch</span><span>Prometheus</span><span>Grafana</span>
-      </div>
-    </article>
-
-    <article class="skill-card">
-      <div class="skill-symbol">⌁</div>
-      <h3>MLOps</h3>
-      <p>Machine learning workflow automation and model lifecycle.</p>
-      <div class="chips">
-        <span>MLflow</span><span>Scikit-learn</span>
-        <span>Python</span><span>Docker</span>
-      </div>
-    </article>
-
+<section class="section section-alt" id="skills">
+  <div class="container">
+    <p class="eyebrow">02 / TECHNICAL EXPERTISE</p>
+    <h2 class="section-title">Tools and technologies</h2>
+    <div class="skills-grid">
+      <article class="skill-card"><h3>Cloud Platforms</h3><p>AWS, EC2, S3, IAM, VPC, EKS, ECR, RDS, Lambda, CloudWatch</p></article>
+      <article class="skill-card"><h3>CI/CD Automation</h3><p>Jenkins, GitHub Actions, GitLab CI, AWS CodePipeline</p></article>
+      <article class="skill-card"><h3>Infrastructure as Code</h3><p>Terraform, AWS CloudFormation, Ansible</p></article>
+      <article class="skill-card"><h3>Containers</h3><p>Docker, Kubernetes, Amazon EKS, Helm</p></article>
+      <article class="skill-card"><h3>Monitoring</h3><p>Prometheus, Grafana, CloudWatch, ELK Stack</p></article>
+      <article class="skill-card"><h3>Version Control</h3><p>Git, GitHub, GitLab, Bitbucket</p></article>
+      <article class="skill-card"><h3>Build and Artifacts</h3><p>Maven, Gradle, Amazon ECR, JFrog Artifactory</p></article>
+      <article class="skill-card"><h3>Scripting and OS</h3><p>Linux, Bash, Shell Scripting, Python</p></article>
+      <article class="skill-card"><h3>DevSecOps</h3><p>SonarQube, Trivy, OWASP Dependency-Check</p></article>
+      <article class="skill-card"><h3>GitOps</h3><p>Argo CD, Kubernetes manifest management</p></article>
+      <article class="skill-card"><h3>MLOps</h3><p>MLflow, Amazon SageMaker, model deployment</p></article>
+    </div>
+    <p class="note">Only list tools you have used or can confidently explain in an interview.</p>
   </div>
 </section>
 
-<!-- PROJECTS -->
 <section class="section" id="projects">
-  <div class="section-heading">
-    <p class="eyebrow">03 / SELECTED WORK</p>
-    <h2>Projects that show how I think.</h2>
-    <p>Explore my hands-on cloud, DevOps, and machine learning projects.</p>
-  </div>
+  <div class="container">
+    <p class="eyebrow">03 / SELECTED PROJECTS</p>
+    <h2 class="section-title">Practical cloud and DevOps projects</h2>
+    <p class="section-intro">Explore my infrastructure automation and deployment engineering work.</p>
 
-  <div class="project-grid">
-
-    <article class="project-card">
-      <div class="project-visual">
-        <span>VPC</span><span>EKS</span><span>Pods</span>
-      </div>
-      <div class="project-content">
-        <p class="project-type">CLOUD · INFRASTRUCTURE AS CODE</p>
-        <h3>AWS EKS Infrastructure with Terraform</h3>
-        <p>
-          AWS infrastructure provisioning using Terraform, including
-          networking, IAM, ECR, and Amazon EKS. Infrastructure
-          provisioning is managed through a separate GitHub Actions pipeline.
-        </p>
-        <div class="chips">
-          <span>AWS</span><span>Terraform</span><span>EKS</span>
-          <span>ECR</span><span>GitHub Actions</span>
+    <div class="project-grid">
+      <article class="project-card">
+        <img src="assets/aws-eks-architecture.png" alt="AWS EKS Terraform architecture" class="project-image">
+        <div class="project-body">
+          <span class="project-category">AWS · TERRAFORM · EKS</span>
+          <h3>AWS EKS Infrastructure Automation</h3>
+          <p>Terraform-based AWS infrastructure covering networking, IAM, ECR and Amazon EKS. Infrastructure provisioning is maintained separately from application deployment.</p>
+          <div class="tech-tags"><span>AWS</span><span>Terraform</span><span>EKS</span><span>ECR</span></div>
+          <a href="https://github.com/DineshKalluri5296/Devops" target="_blank" rel="noopener">View GitHub Repository ↗</a>
         </div>
-        <a href="https://github.com/DineshKalluri5296/Devops"
-           target="_blank" rel="noopener noreferrer">
-          View GitHub repository ↗
-        </a>
-      </div>
-    </article>
+      </article>
 
-    <article class="project-card">
-      <div class="project-visual">
-        <span>ML</span><span>DATA</span><span>MODEL</span>
-      </div>
-      <div class="project-content">
-        <p class="project-type">MACHINE LEARNING · MLOPS</p>
-        <h3>Lung Cancer Prediction – MLOps</h3>
-        <p>
-          An end-to-end machine learning project focused on a lung
-          cancer prediction workflow. Visit the repository to explore
-          the implementation and pipeline.
-        </p>
-        <div class="chips">
-          <span>Python</span><span>Scikit-learn</span>
-          <span>MLflow</span><span>Docker</span>
+      <article class="project-card">
+        <img src="assets/cicd-workflow.png" alt="GitHub Actions Kubernetes deployment workflow" class="project-image">
+        <div class="project-body">
+          <span class="project-category">CI/CD · DOCKER · KUBERNETES</span>
+          <h3>Kubernetes Application Deployment Pipeline</h3>
+          <p>Application delivery workflow designed to build container images, publish them to ECR and deploy Kubernetes manifests to an existing EKS cluster.</p>
+          <div class="tech-tags"><span>GitHub Actions</span><span>Docker</span><span>ECR</span><span>Kubernetes</span></div>
+          <a href="https://github.com/DineshKalluri5296/Devops" target="_blank" rel="noopener">View GitHub Repository ↗</a>
         </div>
-        <a href="https://github.com/DineshKalluri5296/lung-cancer-mlops"
-           target="_blank" rel="noopener noreferrer">
-          View GitHub repository ↗
-        </a>
-      </div>
-    </article>
+      </article>
 
-    <article class="project-card">
-      <div class="project-visual">
-        <span>DATA</span><span>USA</span><span>ML</span>
-      </div>
-      <div class="project-content">
-        <p class="project-type">MACHINE LEARNING · PREDICTION</p>
-        <h3>USA Housing – House Price Prediction</h3>
-        <p>
-          A machine learning project focused on analyzing housing
-          data and predicting house prices. Explore the repository
-          for the dataset, model, and implementation.
-        </p>
-        <div class="chips">
-          <span>Python</span><span>Machine Learning</span>
-          <span>Data Analysis</span>
+      <article class="project-card">
+        <div class="project-placeholder">AWS EC2</div>
+        <div class="project-body">
+          <span class="project-category">AWS · INFRASTRUCTURE AS CODE</span>
+          <h3>AWS EC2 Provisioning with Terraform</h3>
+          <p>Infrastructure automation project using Terraform to provision and manage AWS compute resources and related configuration.</p>
+          <div class="tech-tags"><span>AWS</span><span>EC2</span><span>Terraform</span></div>
+          <a href="https://github.com/DineshKalluri5296/Terraform_AWSEC2" target="_blank" rel="noopener">View GitHub Repository ↗</a>
         </div>
-        <a href="https://github.com/DineshKalluri5296/USA_Housing"
-           target="_blank" rel="noopener noreferrer">
-          View GitHub repository ↗
-        </a>
-      </div>
-    </article>
+      </article>
 
-    <article class="project-card">
-      <div class="project-visual">
-        <span>API</span><span>WEATHER</span><span>ML</span>
-      </div>
-      <div class="project-content">
-        <p class="project-type">MACHINE LEARNING · WEATHER</p>
-        <h3>Weather Prediction</h3>
-        <p>
-          A weather prediction project using machine learning.
-          Explore the repository for the data preparation,
-          model training, and prediction workflow.
-        </p>
-        <div class="chips">
-          <span>Python</span><span>Machine Learning</span>
-          <span>Prediction</span>
+      <article class="project-card">
+        <img src="assets/monitoring-dashboard.png" alt="Prometheus and Grafana monitoring dashboard example" class="project-image">
+        <div class="project-body">
+          <span class="project-category">MONITORING · OBSERVABILITY</span>
+          <h3>Kubernetes Monitoring with Prometheus and Grafana</h3>
+          <p>Planned hands-on project to collect Kubernetes metrics, build dashboards and configure alerts for workload health and resource utilization.</p>
+          <div class="tech-tags"><span>Prometheus</span><span>Grafana</span><span>Kubernetes</span></div>
+          <span class="project-status">Planned project — publish after implementation</span>
         </div>
-        <a href="https://github.com/DineshKalluri5296/weather_prediction"
-           target="_blank" rel="noopener noreferrer">
-          View GitHub repository ↗
-        </a>
-      </div>
-    </article>
-
-    <article class="project-card">
-      <div class="project-visual">
-        <span>AWS</span><span>EC2</span><span>IaC</span>
-      </div>
-      <div class="project-content">
-        <p class="project-type">CLOUD · TERRAFORM</p>
-        <h3>Terraform AWS EC2 Infrastructure</h3>
-        <p>
-          AWS cloud infrastructure provisioning using Terraform.
-          Explore the repository for the EC2 configuration
-          and infrastructure code.
-        </p>
-        <div class="chips">
-          <span>AWS</span><span>EC2</span><span>Terraform</span>
-        </div>
-        <a href="https://github.com/DineshKalluri5296/Terraform_AWSEC2"
-           target="_blank" rel="noopener noreferrer">
-          View GitHub repository ↗
-        </a>
-      </div>
-    </article>
-
-  </div>
-
-  <div class="github-callout">
-    <div>
-      <p class="eyebrow">MORE CODE, MORE LEARNING</p>
-      <h3>Explore my GitHub profile.</h3>
-      <p>Browse repositories, code, and project updates.</p>
+      </article>
     </div>
-    <a class="button button-primary"
-       href="https://github.com/DineshKalluri5296"
-       target="_blank" rel="noopener noreferrer">
-      Visit GitHub ↗
-    </a>
+
+    <div class="github-banner">
+      <div><h3>Explore more of my work</h3><p>Visit my GitHub profile for repositories and project updates.</p></div>
+      <a class="btn btn-primary" href="https://github.com/DineshKalluri5296" target="_blank" rel="noopener">Visit GitHub ↗</a>
+    </div>
   </div>
 </section>
 
-<!-- EXPERIENCE -->
-<section class="section" id="journey">
-  <div class="section-heading">
+<section class="section section-alt" id="experience">
+  <div class="container">
     <p class="eyebrow">04 / PROFESSIONAL JOURNEY</p>
-    <h2>Experience & career.</h2>
-  </div>
+    <h2 class="section-title">Work experience</h2>
 
-  <div class="journey-card">
-
-    <div class="journey-item">
-      <span class="journey-dot"></span>
-      <div>
-        <p class="journey-label">SEP 2025 – PRESENT</p>
+    <div class="timeline">
+      <article class="timeline-item">
+        <span class="timeline-date">Sep 2025 – Present</span>
         <h3>DevOps Engineer</h3>
-        <p>NCPL Inc. · India</p>
+        <h4>NCPL Inc. · India</h4>
         <ul>
-          <li>Designed and maintained CI/CD pipelines using Jenkins, GitHub Actions, and AWS CodePipeline.</li>
-          <li>Automated AWS infrastructure provisioning using Terraform and CloudFormation.</li>
-          <li>Containerized applications using Docker and deployed workloads on Kubernetes and Amazon EKS.</li>
-          <li>Worked on MLOps pipelines, model deployment, monitoring, and lifecycle management.</li>
-          <li>Worked with AWS services including EC2, S3, EKS, RDS, Lambda, IAM, VPC, and ECR, Cloudwatch.</li>
+          <li>Build and maintain CI/CD pipelines using Jenkins, GitHub Actions and AWS CodePipeline.</li>
+          <li>Automate AWS infrastructure provisioning using Terraform and CloudFormation.</li>
+          <li>Containerize workloads using Docker and deploy them on Kubernetes and Amazon EKS.</li>
+          <li>Work with CloudWatch, Prometheus and Grafana for monitoring and observability.</li>
+          <li>Support MLOps workflows using AWS services and MLflow.</li>
         </ul>
-        <small>AWS · Terraform · Jenkins · GitHub Actions · Docker · Kubernetes</small>
-      </div>
-    </div>
+      </article>
 
-    <div class="journey-item">
-      <span class="journey-dot"></span>
-      <div>
-        <p class="journey-label">JUL 2023 – FEB 2024</p>
+      <article class="timeline-item">
+        <span class="timeline-date">Jul 2023 – Feb 2024</span>
         <h3>Jira Support Engineer</h3>
-        <p>Klaus IT Solutions · India</p>
+        <h4>Klaus IT Solutions · India</h4>
         <ul>
           <li>Supported Jira Software and Jira Service Management users.</li>
-          <li>Managed workflows, permissions, schemes, project settings, and user access.</li>
-          <li>Troubleshot platform issues and supported maintenance and upgrades.</li>
-          <li>Worked with reports, filters, dashboards, and JQL.</li>
+          <li>Managed workflows, permissions, project settings and user access.</li>
+          <li>Worked with JQL, filters, reports and dashboards.</li>
+          <li>Troubleshot issues and supported platform maintenance.</li>
         </ul>
-        <small>Jira · Jira Service Management · JQL · Troubleshooting</small>
-      </div>
-    </div>
+      </article>
 
-    <div class="journey-item">
-      <span class="journey-dot"></span>
-      <div>
-        <p class="journey-label">JUN 2021 – JAN 2023</p>
+      <article class="timeline-item">
+        <span class="timeline-date">Jun 2021 – Jan 2023</span>
         <h3>Software Engineering Analyst</h3>
-        <p>Accenture · India</p>
+        <h4>Accenture · India</h4>
         <ul>
-          <li>Contributed to CI/CD pipelines using Jenkins and GitLab CI.</li>
-          <li>Worked on infrastructure automation using Terraform and CloudFormation.</li>
-          <li>Managed containerized applications using Docker and Kubernetes.</li>
-          <li>Monitored applications using CloudWatch, Prometheus, and Grafana.</li>
+          <li>Worked with Jenkins and GitLab CI for build and deployment automation.</li>
+          <li>Supported infrastructure automation using Terraform and CloudFormation.</li>
+          <li>Worked with Docker, Kubernetes and monitoring tools.</li>
+          <li>Supported Linux environments and production troubleshooting.</li>
         </ul>
-        <small>Jenkins · GitLab CI · Terraform · Docker · Kubernetes · Monitoring</small>
-      </div>
-    </div>
+      </article>
 
-    <div class="journey-item">
-      <span class="journey-dot"></span>
-      <div>
-        <p class="journey-label">JAN 2018 – MAR 2021</p>
+      <article class="timeline-item">
+        <span class="timeline-date">Jan 2018 – Mar 2021</span>
         <h3>Associate</h3>
-        <p>Wipro · India</p>
+        <h4>Wipro · India</h4>
         <ul>
-          <li>Supported application development, testing, and troubleshooting.</li>
-          <li>Assisted with cloud-based application deployments and environment configuration.</li>
-          <li>Supported CI/CD pipelines and collaborated with cross-functional teams.</li>
+          <li>Supported cloud infrastructure and application deployment activities.</li>
+          <li>Maintained CI/CD workflows and assisted with operational troubleshooting.</li>
+          <li>Collaborated with development and operations teams.</li>
         </ul>
-        <small>Application Support · Cloud · CI/CD · Troubleshooting</small>
-      </div>
+      </article>
     </div>
-
   </div>
 </section>
 
-<!-- EDUCATION -->
 <section class="section" id="education">
-  <div class="section-heading">
+  <div class="container">
     <p class="eyebrow">05 / EDUCATION</p>
-    <h2>Academic background.</h2>
-  </div>
-
-  <div class="skill-card">
-    <h3>Bachelor of Technology – Computer Science</h3>
-    <p>GIITS, India</p>
-    <p>August 2013 – May 2017</p>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section class="contact-section" id="contact">
-  <div class="contact-panel">
-    <p class="eyebrow">06 / GET IN TOUCH</p>
-    <h2>Let's build something<br>reliable together.</h2>
-
-    <p>
-      I'm interested in DevOps, AWS Cloud, and MLOps opportunities.
-      Feel free to connect with me or explore my work.
-    </p>
-
-    <div class="contact-actions">
-      <a class="button button-primary"
-         href="mailto:dineshkalluri731@gmail.com">
-        Email me ↗
-      </a>
-
-      <a class="button button-secondary"
-         href="https://www.linkedin.com/in/dineshkalluri/"
-         target="_blank" rel="noopener noreferrer">
-        LinkedIn ↗
-      </a>
-
-      <a class="button button-secondary"
-         href="https://github.com/DineshKalluri5296"
-         target="_blank" rel="noopener noreferrer">
-        GitHub ↗
-      </a>
+    <h2 class="section-title">Education and certifications</h2>
+    <div class="education-card">
+      <h3>Bachelor of Technology — Computer Science</h3>
+      <p>GIITS, India · Aug 2013 – May 2017</p>
+    </div>
+    <div class="education-card">
+      <h3>Professional Certifications</h3>
+      <p>Add only certifications you have completed. Include the issuing organization, date and credential link.</p>
     </div>
   </div>
 </section>
 
+<section class="section section-alt" id="contact">
+  <div class="container contact-panel">
+    <p class="eyebrow">06 / GET IN TOUCH</p>
+    <h2>Let's build reliable systems together.</h2>
+    <p>I'm interested in DevOps Engineer and AWS Cloud opportunities. Feel free to connect with me.</p>
+    <div class="contact-actions">
+      <a class="btn btn-primary" href="mailto:dineshkalluri731@gmail.com">Email Me</a>
+      <a class="btn btn-outline" href="https://www.linkedin.com/in/dineshkalluri/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-outline" href="https://github.com/DineshKalluri5296" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
-  <a class="logo" href="#">DK.</a>
-  <p>Designed & built by Dinesh Kalluri · <span id="year"></span></p>
-  <a href="#">Back to top ↑</a>
+  <p>© <span id="current-year"></span> Dinesh Kalluri · DevOps Engineer</p>
+  <a href="#home">Back to top ↑</a>
 </footer>
 
 <script src="script.js"></script>
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
-
 </body>
 </html>
