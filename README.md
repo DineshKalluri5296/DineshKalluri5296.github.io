@@ -1,33 +1,84 @@
-# Dinesh Kalluri — DevOps Engineer Portfolio
 
-A responsive static portfolio website built with HTML, CSS and JavaScript. It is designed for GitHub Pages hosting.
+# Dinesh Kalluri | DevOps Engineer Portfolio
 
-## Files
-- `index.html` — website content
-- `style.css` — responsive visual design
-- `script.js` — mobile navigation and current year
+Professional portfolio showcasing my DevOps engineering skills,
+AWS cloud projects, infrastructure automation and CI/CD experience.
 
-## Before publishing
-1. Open `index.html`.
-2. Replace `YOUR_EMAIL@example.com` with your real email address.
-3. Replace `YOUR_LINKEDIN_URL` with your LinkedIn profile slug or full URL.
-4. Replace the photo placeholder card with your own professional photo if you want one.
-5. Review the experience, project descriptions and skills. Keep only details you can verify and explain in an interview.
-6. Update the experience figure if six years does not accurately describe your professional experience.
+## Live Portfolio
 
-## Publish with GitHub Pages
-The intended repository name is `DineshKalluri5296.github.io`.
+https://dineshkalluri5296.github.io/
 
-1. Sign in to GitHub and create a **public** repository named exactly `DineshKalluri5296.github.io`.
-2. Upload `index.html`, `style.css`, and `script.js` to the repository root (not inside another folder).
-3. Open the repository's **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then save.
-6. Wait for the Pages deployment to finish. Visit `https://dineshkalluri5296.github.io/`.
+## Technical Skills
 
-If you already have a repository with that exact name, upload these files to it instead of creating another one.
+- Cloud: AWS, EC2, S3, IAM, VPC, EKS, ECR
+- Infrastructure as Code: Terraform, CloudFormation
+- CI/CD: Jenkins, GitHub Actions, GitLab CI
+- Containers: Docker, Kubernetes, Helm
+- Monitoring: Prometheus, Grafana, CloudWatch
+- Scripting: Python, Bash, Linux
+- Version Control: Git, GitHub
 
-## Notes
-- This is a static website; no server or paid hosting is required.
-- The profile image area is currently a designed placeholder, not a real photograph.
-- Project links point to the GitHub repositories supplied for this portfolio.
+## Featured Projects
+
+### 1. AWS EKS Infrastructure Automation
+
+Repository:
+https://github.com/DineshKalluri5296/Devops
+
+Technologies:
+AWS, Terraform, VPC, IAM, EKS, ECR, GitHub Actions.
+
+### 2. Kubernetes Application Deployment
+
+Repository:
+https://github.com/DineshKalluri5296/Devops
+
+Technologies:
+Docker, Amazon ECR, Kubernetes, GitHub Actions.
+
+### 3. AWS EC2 Provisioning with Terraform
+
+Repository:
+https://github.com/DineshKalluri5296/Terraform_AWSEC2
+
+Technologies:
+AWS, EC2, Terraform.
+
+### 4. Kubernetes Monitoring
+
+Planned project:
+Prometheus, Grafana and Kubernetes.
+
+## Website Structure
+
+- index.html: Portfolio content
+- style.css: Website styling
+- script.js: Interactive navigation
+- profile.jpeg: Profile photo
+- assets/: Architecture diagrams and screenshots
+- resume/: Resume PDF
+
+## Deployment
+
+This website is hosted using GitHub Pages.
+
+1. Push the website files to the main branch.
+2. Open repository Settings.
+3. Select Pages.
+4. Choose Deploy from a branch.
+5. Select main and / (root).
+6. Save and wait for deployment.
+
+## Contact
+
+Email: dineshkalluri731@gmail.com
+
+LinkedIn:
+https://www.linkedin.com/in/dineshkalluri/
+
+GitHub:
+https://github.com/DineshKalluri5296
+
+---
+
+Built by Dinesh Kalluri.
